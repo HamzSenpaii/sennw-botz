@@ -44,3 +44,28 @@ sennw-botz/
     ├── cekidch.js
     ├── public.js
     └── self.js
+```
+
+## Requirements
+
+- Termux atau Panel Pterodactyl
+- Internet connection
+- Storage permission
+
+## Tech Stack
+- nodejs
+
+## Credits
+
+Special thanks to all open-source.
+
+## Author
+
+Created with by **HamzSenpaii**
+
+GitHub:
+https://github.com/HamzSenpaii
+
+---
+
+<p align="center">© 2026 <b>Sennw-Botz</b> – All rights reserved.</p>
