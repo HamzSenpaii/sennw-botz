@@ -1,0 +1,18 @@
+{
+    "name": "sennw-botz",
+    "version": "1.0.0",
+    "description": "Bot WhatsApp Baileys.",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "@img/sharp-wasm32": "^0.35.6",
+        "@whiskeysockets/baileys": "latest",
+        "jimp": "^1.7.0",
+        "node-webpmux": "^3.2.1",
+        "pino": "latest",
+        "sharp": "^0.35.6"
+    }
+}
