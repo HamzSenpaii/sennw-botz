@@ -4,7 +4,7 @@ export const config = {
     botName: "Sennw Botz",
     botVersion: "1.0.0",
     ownerName: "HamzSenpaii",
-    ownerNumber: "6285169684517",
+    ownerNumber: "62xxxxx",
     mode: "public", // "public" atau "self"
     prefix: ".",
 
